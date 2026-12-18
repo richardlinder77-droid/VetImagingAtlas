@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Extract Android project
-        run: unzip -o VetImagingAtlas-source.zip -d .
+        run: unzip -o VetImagingAtlas-Android-Project-v0.5-GitHub-Build.zip -d .
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
